@@ -1,4 +1,5 @@
 name: Playwright Python QA
+# Playwright Python automation CI
 
 on:
   push:
